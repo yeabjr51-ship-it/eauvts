@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: eau-confession-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: API_TOKEN
+        value: "YOUR_BOT_TOKEN"
+      - key: CHANNEL_ID
+        value: "YOUR_CHANNEL_ID"
+      - key: WEBHOOK_URL
+        value: "https://yourapp.onrender.com"
+    runtime: python-3.12.17
